@@ -1,0 +1,56 @@
+
+/* 0.Importación de la fuente Roboto Mono desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+/* 1. Define tu paleta: al menos un color en HEX, uno en RGB y uno en HSL.
+      Uno de ellos tiene que tener transparencia (rgba o hsla). */
+:root {
+  --color-principal: #3498db;
+  --color-secundario: rgb(255, 105, 180);
+  --color-acento: hsl(45, 100%, 50%);
+  --color-suave: hsla(120, 100%, 50%, 0.3);
+  --color-fondo: #f4f4f4;
+  --color-texto: #333;
+  --color-texto-header: #fff;
+}
+
+
+body {
+  /* 2. Fondo claro con background-color y texto oscuro con color */
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: "Roboto Mono", "Courier New", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header {
+  /* 3. Gradiente con linear-gradient, un ángulo y dos colores de tu paleta */
+  background: linear-gradient(90deg, var(--color-principal), var(--color-secundario));
+  color: var(--color-texto-header);
+  padding: 3rem;
+}
+
+section {
+  /* 4. Fondo suave con tu color con transparencia */
+  background-color: var(--color-suave);
+  margin: 1rem;
+  padding: 1rem;
+}
+
+/* 5. Comentario: qué probaste con DevTools */
+/* Probe con 135deg y me gusto como se ve en 90deg, tambien probe con 45deg y 180deg, pero no me gusto tanto. */
+
+/* 6. Estilo para el título principal */
+.title-primary {
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+/* 6. Estilo para el título secundario */
+.title-secondary {
+  font-weight: 500;
+  font-size: 1.5rem;
+}
